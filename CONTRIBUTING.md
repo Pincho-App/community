@@ -2,7 +2,7 @@
 
 Thank you for your interest in helping improve WirePusher! This guide will help you submit quality bug reports and feature requests so we can address them quickly.
 
-## 📋 Before You Submit
+## Before You Submit
 
 ### Search First
 Before creating a new issue, please search existing issues to see if someone else has already reported it. If you find a similar issue, add your comments or reactions instead of creating a duplicate.
@@ -15,7 +15,7 @@ Before creating a new issue, please search existing issues to see if someone els
 - **Account Issues** → Email support@wirepusher.dev
 - **General Questions** → Use our [Help Center](https://wirepusher.dev/help) or email support
 
-## 🐛 Reporting Bugs
+## Reporting Bugs
 
 A good bug report helps us fix issues faster. Use our [Bug Report template](https://gitlab.com/wirepusher/community/-/issues/new?issuable_template=Bug) and include:
 
@@ -61,7 +61,7 @@ A good bug report helps us fix issues faster. Use our [Bug Report template](http
 - **Unrelated Issues**: One bug per issue please
 - **Feature Requests**: Those go in a separate Feature Request
 
-## ✨ Requesting Features
+## Requesting Features
 
 Great feature requests explain the problem you're trying to solve. Use our [Feature Request template](https://gitlab.com/wirepusher/community/-/issues/new?issuable_template=Feature) and include:
 
@@ -88,14 +88,14 @@ Great feature requests explain the problem you're trying to solve. Use our [Feat
 - Alternative solutions you've considered
 - Workarounds you're currently using
 
-## 📝 Writing Style Guidelines
+## Writing Style Guidelines
 
 - **Be respectful and professional** - We're all here to make WirePusher better
 - **Be specific** - "The app crashes" is less helpful than "App crashes when creating a token on iOS 17"
 - **Be concise** - Long reports are hard to parse. Focus on the essential details
 - **Use proper formatting** - Use markdown for code blocks, lists, and emphasis
 
-## ⏱️ What to Expect
+## What to Expect
 
 ### Response Times
 - **Bug Reports**: We aim to respond within 2-3 business days
@@ -115,7 +115,7 @@ We appreciate all feedback, but we can't implement everything. We prioritize bas
 - Technical feasibility
 - Available resources
 
-## 🙏 Code of Conduct
+## Code of Conduct
 
 ### Be Kind and Respectful
 - Treat everyone with respect
@@ -131,7 +131,7 @@ We appreciate all feedback, but we can't implement everything. We prioritize bas
 
 **Violations will result in issue deletion and possible account restrictions.**
 
-## 📞 Need Help?
+## Need Help?
 
 If you're not sure whether something is a bug, need help using WirePusher, or have questions about contributing:
 

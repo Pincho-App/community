@@ -2,14 +2,14 @@
 
 Welcome to the WirePusher Community repository! This is the public home for bug reports, feature requests, and community discussions about WirePusher - Push Notifications Made Simple.
 
-## 📋 What This Repo Is For
+## What This Repo Is For
 
-- **🐛 Bug Reports** - Found a bug? Help us fix it by submitting a detailed report
-- **✨ Feature Requests** - Have an idea for a new feature? We'd love to hear it!
-- **💬 Discussions** - General questions, feedback, and community engagement
-- **📖 Documentation Feedback** - Suggestions for improving our docs
+- **Bug Reports** - Found a bug? Help us fix it by submitting a detailed report
+- **Feature Requests** - Have an idea for a new feature? We'd love to hear it!
+- **Discussions** - General questions, feedback, and community engagement
+- **Documentation Feedback** - Suggestions for improving our docs
 
-## 🚀 Get Started
+## Get Started
 
 ### Report a Bug
 Found something broken? [Submit a bug report](https://gitlab.com/wirepusher/community/-/issues/new?issuable_template=Bug) using our template.
@@ -30,7 +30,7 @@ Have an idea? [Submit a feature request](https://gitlab.com/wirepusher/community
 - How you envision it working
 - Any examples from other apps (if applicable)
 
-## 🔒 What Doesn't Go Here
+## What Doesn't Go Here
 
 ### Security Vulnerabilities
 **DO NOT** report security vulnerabilities as public issues. Instead, email us at:
@@ -44,7 +44,7 @@ For problems with your specific account (billing, login issues, etc.), please em
 
 We typically respond within 24-48 hours.
 
-## 📚 Resources
+## Resources
 
 - **Website**: [wirepusher.dev](https://wirepusher.dev)
 - **Documentation**: [wirepusher.dev/help](https://wirepusher.dev/help)
@@ -56,15 +56,15 @@ We typically respond within 24-48 hours.
 - [Go SDK](https://gitlab.com/wirepusher/go-sdk)
 - [CLI Tool](https://gitlab.com/wirepusher/cli)
 
-## 🗺️ Roadmap
+## Roadmap
 
 Check out our [public roadmap](ROADMAP.md) to see what we're working on and what's planned for the future.
 
-## 🤝 Contributing
+## Contributing
 
 Please read our [contributing guidelines](CONTRIBUTING.md) before submitting issues to ensure we can help you as quickly as possible.
 
-## 📞 Support
+## Support
 
 - **General Support**: support@wirepusher.dev
 - **Security Issues**: security@wirepusher.dev
@@ -72,4 +72,4 @@ Please read our [contributing guidelines](CONTRIBUTING.md) before submitting iss
 
 ---
 
-**Thank you for being part of the WirePusher community!** 🎉
+**Thank you for being part of the WirePusher community!**

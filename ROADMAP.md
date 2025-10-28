@@ -6,13 +6,13 @@ This roadmap provides visibility into what we're working on and what's planned f
 
 ---
 
-## 🚧 In Progress
+## In Progress
 
 <!-- Features currently being developed -->
 
 ---
 
-## 📅 Planned
+## Planned
 
 ### Near-Term
 
@@ -24,19 +24,19 @@ This roadmap provides visibility into what we're working on and what's planned f
 
 ---
 
-## 🤔 Under Consideration
+## Under Consideration
 
 <!-- Features we're evaluating but haven't committed to yet -->
 
 ---
 
-## ✅ Recently Completed
+## Recently Completed
 
 <!-- Recently shipped features -->
 
 ---
 
-## 💡 Have Ideas?
+## Have Ideas?
 
 We'd love to hear your suggestions! [Submit a feature request](https://gitlab.com/wirepusher/community/-/issues/new?issuable_template=Feature) to share your ideas with us.
 
