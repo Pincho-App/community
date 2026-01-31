@@ -1,11 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<svg width="112" height="29" viewBox="0 0 112 29" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-    <g transform="matrix(1,0,0,1,-92.2827,-437.838)">
-        <g transform="matrix(1,0,0,1,0,268.703)">
-            <g>
-                <g transform="matrix(1,-0,-0,1,92.2827,169.135)">
-                    <use xlink:href="#_Image2" x="50" y="0" width="10.942px" height="0.981px" transform="matrix(0.994694,0,0,0.980614,0,0)"/>
-                </g>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 112 29" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:serif="http://www.serif.com/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
+    <g transform="matrix(1,0,0,1,-0.2975,-0.4385)">
+        <g transform="matrix(1,0,0,1,-92.2827,-437.838)">
+            <g transform="matrix(1,0,0,1,0.2972,269.142)">
                 <g transform="matrix(1,0,0,1,101.348,184.973)">
                     <path d="M0,-0.148L0.259,-0.148C1.924,-0.148 2.85,-1.037 2.85,-2.443C2.85,-3.848 1.924,-4.737 0.259,-4.737L0,-4.737L0,-0.148ZM2.59,7.03L0.703,7.03L0.703,11.915L-9.065,11.915L-9.065,-12.063L2.553,-12.063C7.882,-12.063 12.211,-7.771 12.211,-2.443C12.211,2.775 7.919,7.03 2.59,7.03" style="fill:rgb(49,227,248);fill-rule:nonzero;"/>
                 </g>
@@ -30,7 +28,4 @@
             </g>
         </g>
     </g>
-    <defs>
-        <image id="_Image2" width="11px" height="1px" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAsAAAABCAYAAAAIN1RAAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAAEElEQVQImWPk4wz4z0AkAAA6PAFoMCeyyAAAAABJRU5ErkJggg=="/>
-    </defs>
 </svg>
