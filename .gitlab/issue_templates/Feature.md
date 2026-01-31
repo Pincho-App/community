@@ -8,10 +8,10 @@
 <!-- How do you envision this feature working? -->
 <!-- Describe the user experience - what would you do, what would you see? -->
 
-## Why It's Valuable
+## Why it's valuable
 
 <!-- Why should we build this? -->
-<!-- How many users would benefit? How does it improve the WirePusher experience? -->
+<!-- How many users would benefit? How does it improve the Pincho experience? -->
 
 ## Examples (Optional)
 

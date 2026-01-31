@@ -1,43 +1,43 @@
-# WirePusher Roadmap
+# Pincho roadmap
 
-This roadmap provides visibility into what we're working on and what's planned for the future. Dates and priorities may change based on community feedback and business needs.
+Current development priorities and planned features. Dates and priorities subject to change based on feedback and technical constraints.
 
-> **Last Updated**: [DATE]
+> **Last updated**: January 2026
 
 ---
 
-## In Progress
+## In progress
 
-<!-- Features currently being developed -->
+<!-- Features currently in development -->
 
 ---
 
 ## Planned
 
-### Near-Term
+### Near-term
 
-<!-- Features planned for the next few months -->
+<!-- Features scheduled for next quarter -->
 
 ### Future
 
-<!-- Features being considered for later -->
+<!-- Features under consideration for later -->
 
 ---
 
-## Under Consideration
+## Under consideration
 
-<!-- Features we're evaluating but haven't committed to yet -->
-
----
-
-## Recently Completed
-
-<!-- Recently shipped features -->
+<!-- Features being evaluated -->
 
 ---
 
-## Have Ideas?
+## Recently completed
 
-We'd love to hear your suggestions! [Submit a feature request](https://gitlab.com/wirepusher/community/-/issues/new?issuable_template=Feature) to share your ideas with us.
+<!-- Shipped features -->
 
-**Note**: This roadmap is not a guarantee of what will be built or when. Priorities can shift based on user feedback, technical constraints, and business needs.
+---
+
+## Submit feedback
+
+[Create feature request](https://gitlab.com/pincho-app/community/-/issues/new?issuable_template=Feature) to propose new capabilities.
+
+This roadmap reflects current planning. Priorities shift based on user feedback, technical requirements, and resource availability.

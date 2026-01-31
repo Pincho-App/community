@@ -1,144 +1,96 @@
-# Contributing to WirePusher
+# Contributing to Pincho
 
-Thank you for your interest in helping improve WirePusher! This guide will help you submit quality bug reports and feature requests so we can address them quickly.
+Guidelines for submitting quality bug reports and feature requests.
 
-## Before You Submit
+## Before submitting
 
-### Search First
-Before creating a new issue, please search existing issues to see if someone else has already reported it. If you find a similar issue, add your comments or reactions instead of creating a duplicate.
+### Search existing issues
 
-### Choose the Right Channel
+Check if the issue already exists. Add comments or reactions to existing issues instead of creating duplicates.
 
-- **Bug Reports** → This repository (use Bug template)
-- **Feature Requests** → This repository (use Feature template)
-- **Security Issues** → Email security@wirepusher.dev (DO NOT create public issues)
-- **Account Issues** → Email support@wirepusher.dev
-- **General Questions** → Use our [Help Center](https://wirepusher.dev/help) or email support
+### Select the correct channel
 
-## Reporting Bugs
+| Type | Destination |
+|------|-------------|
+| Bug reports | This repository ([Bug template](https://gitlab.com/pincho-app/community/-/issues/new?issuable_template=Bug)) |
+| Feature requests | This repository ([Feature template](https://gitlab.com/pincho-app/community/-/issues/new?issuable_template=Feature)) |
+| Security issues | security@pincho.app — do not create public issues |
+| Account issues | support@pincho.app |
+| General questions | [Help documentation](https://pincho.app/help) |
 
-A good bug report helps us fix issues faster. Use our [Bug Report template](https://gitlab.com/wirepusher/community/-/issues/new?issuable_template=Bug) and include:
+## Bug reports
 
-### Required Information
+Use the [Bug Report template](https://gitlab.com/pincho-app/community/-/issues/new?issuable_template=Bug).
 
-1. **Clear Description**
-   - What went wrong?
-   - When did it start happening?
-   - How often does it occur?
+### Required
 
-2. **Steps to Reproduce**
-   - List the exact steps needed to trigger the bug
-   - Be as specific as possible
-   - Example:
-     1. Open the app
-     2. Go to Settings → API Tokens
-     3. Tap "Create New Token"
-     4. App crashes
+1. **Description** — What failed, when it started, frequency of occurrence
+2. **Reproduction steps** — Exact sequence to trigger the bug
+3. **Expected vs actual** — What should happen vs what does happen
+4. **Environment** — Platform (iOS/Android/Web), OS version, app version, device model
+5. **Evidence** — Screenshots, error messages, logs (redact sensitive data)
 
-3. **Expected vs Actual Behavior**
-   - What did you expect to happen?
-   - What actually happened?
+### Example reproduction steps
 
-4. **Device Information**
-   - Platform (iOS/Android/Web)
-   - OS version (e.g., iOS 17.2, Android 14)
-   - App version (found in Settings → About)
-   - Device model (e.g., iPhone 15 Pro, Pixel 8)
+```
+1. Open app
+2. Navigate to Settings → API Tokens
+3. Tap "Create token"
+4. Result: App crashes
+```
 
-5. **Screenshots/Recordings** (if applicable)
-   - Visual evidence helps immensely
-   - Redact any sensitive information
+### Do not include
 
-### Optional But Helpful
+- Passwords, API tokens, or personal data
+- Multiple unrelated bugs in one issue
+- Feature requests (separate template)
 
-- Error messages or logs
-- Network conditions (WiFi, cellular, offline)
-- Whether it works in other environments
+## Feature requests
 
-### What NOT to Include
+Use the [Feature Request template](https://gitlab.com/pincho-app/community/-/issues/new?issuable_template=Feature).
 
-- **Personal Information**: Never share passwords, API tokens, or personal data
-- **Unrelated Issues**: One bug per issue please
-- **Feature Requests**: Those go in a separate Feature Request
+### Required
 
-## Requesting Features
+1. **Problem/use case** — What you're trying to accomplish and why current solutions are inadequate
+2. **Proposed solution** — How you envision it working
+3. **Impact** — Who benefits and how many users this affects
 
-Great feature requests explain the problem you're trying to solve. Use our [Feature Request template](https://gitlab.com/wirepusher/community/-/issues/new?issuable_template=Feature) and include:
+### Optional
 
-### Required Information
+- Examples from other products
+- Alternative approaches considered
+- Current workarounds
 
-1. **The Problem/Use Case**
-   - What are you trying to accomplish?
-   - Why is the current solution inadequate?
-   - Who else would benefit from this?
+## Writing guidelines
 
-2. **Proposed Solution**
-   - How do you envision it working?
-   - What would the user experience be like?
-   - Any UI mockups or examples?
+- **Be specific** — "App crashes on iOS 17 when creating token" not "the app crashes"
+- **Be concise** — Focus on essential details
+- **Use markdown** — Code blocks for errors, lists for steps
 
-3. **Why It's Valuable**
-   - What's the impact if we build this?
-   - How does it align with WirePusher's goals?
-   - How many users would this help?
+## Response timeline
 
-### Optional But Helpful
+| Type | Response |
+|------|----------|
+| Bug reports | 2-3 business days |
+| Feature requests | Monthly review |
+| Security issues | Immediate (via email) |
 
-- Examples from other apps
-- Alternative solutions you've considered
-- Workarounds you're currently using
+## Triage process
 
-## Writing Style Guidelines
+1. Issue labeled and categorized
+2. Additional information requested if needed
+3. Priority assessed based on impact, alignment, and feasibility
+4. Status updates provided on changes
 
-- **Be respectful and professional** - We're all here to make WirePusher better
-- **Be specific** - "The app crashes" is less helpful than "App crashes when creating a token on iOS 17"
-- **Be concise** - Long reports are hard to parse. Focus on the essential details
-- **Use proper formatting** - Use markdown for code blocks, lists, and emphasis
+## Code of conduct
 
-## What to Expect
-
-### Response Times
-- **Bug Reports**: We aim to respond within 2-3 business days
-- **Feature Requests**: We review these monthly and will comment on feasibility
-- **Security Issues**: Immediate response (email security@wirepusher.dev)
-
-### Triage Process
-1. We'll label your issue (bug, feature, question, etc.)
-2. We may ask for more information
-3. We'll assess priority and add it to our backlog
-4. You'll be notified of any status changes
-
-### Not Every Issue Will Be Implemented
-We appreciate all feedback, but we can't implement everything. We prioritize based on:
-- User impact (how many users are affected?)
-- Alignment with product vision
-- Technical feasibility
-- Available resources
-
-## Code of Conduct
-
-### Be Kind and Respectful
-- Treat everyone with respect
 - Assume good intent
 - Provide constructive feedback
-- Help create a welcoming environment
+- One issue per submission
 
-### Unacceptable Behavior
-- Harassment or discrimination
-- Spam or advertising
-- Trolling or inflammatory comments
-- Sharing others' private information
+Harassment, spam, and disclosure of private information will result in issue deletion.
 
-**Violations will result in issue deletion and possible account restrictions.**
+## Contact
 
-## Need Help?
-
-If you're not sure whether something is a bug, need help using WirePusher, or have questions about contributing:
-
-- **Documentation**: [wirepusher.dev/help](https://wirepusher.dev/help)
-- **Email Support**: support@wirepusher.dev
-- **Feature Ideas**: Start a discussion issue first if you're unsure
-
----
-
-**Thank you for helping make WirePusher better!** Every report and suggestion helps us improve the experience for everyone.
+- **Documentation**: [pincho.app/help](https://pincho.app/help)
+- **Support**: support@pincho.app
