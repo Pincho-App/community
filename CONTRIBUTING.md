@@ -1,96 +1,27 @@
-# Contributing to Pincho
+# Contributing to the Frequency
 
-Guidelines for submitting quality bug reports and feature requests.
+First off, thank you for tuning in.
 
-## Before submitting
+As a solo developer, I rely on detailed bug reports and clear feature requests to keep Pincho efficient. I don't have a QA team to reproduce vague issues, so I need your help to keep the signal clear.
 
-### Search existing issues
+## 🐛 Reporting Bugs
 
-Check if the issue already exists. Add comments or reactions to existing issues instead of creating duplicates.
+Before you open an issue, please:
 
-### Select the correct channel
+1. **Search the archives:** Check if the issue already exists.
+2. **Isolate the signal:** Can you reproduce it with a `curl` command or a minimal code snippet?
+3. **Sanitize:** Ensure no API Keys or real user PII are in your logs.
 
-| Type | Destination |
-|------|-------------|
-| Bug reports | This repository ([Bug template](https://gitlab.com/pincho-app/community/-/issues/new?issuable_template=Bug)) |
-| Feature requests | This repository ([Feature template](https://gitlab.com/pincho-app/community/-/issues/new?issuable_template=Feature)) |
-| Security issues | security@pincho.app — do not create public issues |
-| Account issues | support@pincho.app |
-| General questions | [Help documentation](https://pincho.app/help) |
+## 💡 Feature Requests
 
-## Bug reports
+I build based on "Why," not just "What."
+When proposing a feature, please explain the **problem** you are trying to solve in your workflow.
 
-Use the [Bug Report template](https://gitlab.com/pincho-app/community/-/issues/new?issuable_template=Bug).
+## 🛠️ Pull Requests
 
-### Required
+- **SDKs:** I happily accept PRs for the SDK repositories (Python/Go). Please keep them small and atomic.
+- **Core Platform:** The Pincho backend is closed-source. This repository is primarily for tracking issues and roadmap items.
 
-1. **Description** — What failed, when it started, frequency of occurrence
-2. **Reproduction steps** — Exact sequence to trigger the bug
-3. **Expected vs actual** — What should happen vs what does happen
-4. **Environment** — Platform (iOS/Android/Web), OS version, app version, device model
-5. **Evidence** — Screenshots, error messages, logs (redact sensitive data)
+---
 
-### Example reproduction steps
-
-```
-1. Open app
-2. Navigate to Settings → API Tokens
-3. Tap "Create token"
-4. Result: App crashes
-```
-
-### Do not include
-
-- Passwords, API tokens, or personal data
-- Multiple unrelated bugs in one issue
-- Feature requests (separate template)
-
-## Feature requests
-
-Use the [Feature Request template](https://gitlab.com/pincho-app/community/-/issues/new?issuable_template=Feature).
-
-### Required
-
-1. **Problem/use case** — What you're trying to accomplish and why current solutions are inadequate
-2. **Proposed solution** — How you envision it working
-3. **Impact** — Who benefits and how many users this affects
-
-### Optional
-
-- Examples from other products
-- Alternative approaches considered
-- Current workarounds
-
-## Writing guidelines
-
-- **Be specific** — "App crashes on iOS 17 when creating token" not "the app crashes"
-- **Be concise** — Focus on essential details
-- **Use markdown** — Code blocks for errors, lists for steps
-
-## Response timeline
-
-| Type | Response |
-|------|----------|
-| Bug reports | 2-3 business days |
-| Feature requests | Monthly review |
-| Security issues | Immediate (via email) |
-
-## Triage process
-
-1. Issue labeled and categorized
-2. Additional information requested if needed
-3. Priority assessed based on impact, alignment, and feasibility
-4. Status updates provided on changes
-
-## Code of conduct
-
-- Assume good intent
-- Provide constructive feedback
-- One issue per submission
-
-Harassment, spam, and disclosure of private information will result in issue deletion.
-
-## Contact
-
-- **Documentation**: [pincho.app/help](https://pincho.app/help)
-- **Support**: support@pincho.app
+**Code of Conduct:** Be kind. Be precise. We are all engineers here.
