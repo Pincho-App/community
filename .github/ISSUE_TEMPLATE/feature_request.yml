@@ -1,0 +1,51 @@
+name: Feature Request
+description: Suggest a new feature or improvement
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem / Use Case
+      description: What problem are you trying to solve? What would you like to accomplish? Describe the use case and why the current solution isn't sufficient.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposed-solution
+    attributes:
+      label: Proposed Solution
+      description: How do you envision this feature working? Describe the user experience -- what would you do, what would you see?
+    validations:
+      required: true
+
+  - type: textarea
+    id: why-valuable
+    attributes:
+      label: Why it's valuable
+      description: Why should we build this? How many users would benefit? How does it improve the Pincho experience?
+    validations:
+      required: false
+
+  - type: textarea
+    id: examples
+    attributes:
+      label: Examples (Optional)
+      description: Have you seen this feature in other apps? How did they implement it? Add links, screenshots, or mockups if you have them.
+    validations:
+      required: false
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives Considered (Optional)
+      description: Are there any workarounds you're currently using? Did you consider other solutions? Why is this approach better?
+    validations:
+      required: false
+
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: Additional Context
+      description: Anything else we should know? Platform-specific considerations? Integration with other features?
+    validations:
+      required: false

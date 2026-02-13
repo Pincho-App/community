@@ -25,14 +25,14 @@ Pincho is designed to be integrated directly into your backend. Here are the off
 
 | Language                  | Repository                                                   | Package Manager                                                         |
 | :------------------------ | :----------------------------------------------------------- | :---------------------------------------------------------------------- |
-| **Go**                    | [pincho-go](https://gitlab.com/pincho-app/pincho-go)         | `go get gitlab.com/pincho-app/pincho-go`                                |
-| **Python**                | [pincho-python](https://gitlab.com/pincho-app/pincho-python) | `pip install pincho-sdk`                                                |
-| **JavaScript/TypeScript** | [pincho-js](https://gitlab.com/pincho-app/pincho-js)         | `npm install pincho`                                                    |
-| **PHP**                   | [pincho-php](https://gitlab.com/pincho-app/pincho-php)       | `composer require pincho/sdk`                                           |
-| **C# (.NET)**             | [pincho-csharp](https://gitlab.com/pincho-app/pincho-csharp) | `dotnet add package Pincho`                                             |
-| **Rust**                  | [pincho-rust](https://gitlab.com/pincho-app/pincho-rust)     | `pincho = ">=1.0.0"`                                                    |
-| **Shell**                 | [pincho-sh](https://gitlab.com/pincho-app/pincho-sh)         | `curl -sL gitlab.com/pincho-app/pincho-sh/-/raw/main/install.sh \| sh`  |
-| **CLI**                   | [pincho-cli](https://gitlab.com/pincho-app/pincho-cli)       | `curl -sL gitlab.com/pincho-app/pincho-cli/-/raw/main/install.sh \| sh` |
+| **Go**                    | [pincho-go](https://github.com/Pincho-App/pincho-go)         | `go get github.com/Pincho-App/pincho-go`                                |
+| **Python**                | [pincho-python](https://github.com/Pincho-App/pincho-python) | `pip install pincho-sdk`                                                |
+| **JavaScript/TypeScript** | [pincho-js](https://github.com/Pincho-App/pincho-js)         | `npm install pincho`                                                    |
+| **PHP**                   | [pincho-php](https://github.com/Pincho-App/pincho-php)       | `composer require pincho/sdk`                                           |
+| **C# (.NET)**             | [pincho-csharp](https://github.com/Pincho-App/pincho-csharp) | `dotnet add package Pincho`                                             |
+| **Rust**                  | [pincho-rust](https://github.com/Pincho-App/pincho-rust)     | `pincho = ">=1.0.0"`                                                    |
+| **Shell**                 | [pincho-sh](https://github.com/Pincho-App/pincho-sh)         | `curl -sL raw.githubusercontent.com/Pincho-App/pincho-sh/main/install.sh \| sh`  |
+| **CLI**                   | [pincho-cli](https://github.com/Pincho-App/pincho-cli)       | `curl -sL raw.githubusercontent.com/Pincho-App/pincho-cli/main/install.sh \| sh` |
 
 _Looking for the raw API reference? Check the [official docs](https://pincho.app/help)._
 
@@ -47,14 +47,14 @@ I use this repository to track everything public-facing. Here is how you can tun
 Found a glitch in the matrix? An API endpoint returning 500s?
 
 - **Check existing issues** to see if I'm already tracking it.
-- **Open a [Bug Report](https://gitlab.com/pincho-app/community/-/issues/new?issue[type]=issue)**.
+- **Open a [Bug Report](https://github.com/Pincho-App/community/issues/new)**.
 - _Tip: Please include your SDK language (Go/Python) and the request ID if possible. It helps me debug faster._
 
 ### Feature Requests
 
 Wish Pincho could do something it can't?
 
-- **Open a [Feature Request](https://gitlab.com/pincho-app/community/-/issues/new?issue[type]=issue)**.
+- **Open a [Feature Request](https://github.com/Pincho-App/community/issues/new)**.
 - Tell me **why** you need it. Context helps me prioritize better than raw metrics.
 
 ---
